@@ -25,10 +25,6 @@ author_profile: true
     When Agents Say One Thing and Do Another: Validating Elicited Beliefs from LLMs.    
     [[Preprint]](https://arxiv.org/abs/2602.06286).
 
-*   Smriti Jha, Vidhi Jain, Jianyu Xu, Grace Liu, Sowmya Ramesh, Jitender Nagpal, Gretchen Chapman, Benjamin Bellows, Siddhartha Goyal, Aarti Singh, Bryan Wilder.  
-    Developing and evaluating a chatbot to support maternal health care.    
-    [[Preprint]](https://arxiv.org/abs/2603.13168).
-
 *   Maitreyi Swaroop, Shikha Bhat, Samantha Rodriguez, Tamar Krishnamurti, Bryan Wilder.  
     Representation Learning for Sample-Efficient CATE Estimation by Leveraging Multiple Outcomes.    
     [[Preprint]](https://arxiv.org/abs/2609.06294).
@@ -44,6 +40,10 @@ author_profile: true
 *   Lydia T. Liu, Inioluwa Deborah Raji, Angela Zhou, Luke Guerdan, Jessica Hullman, Daniel Malinsky, Bryan Wilder, Simone Zhang, Hammaad Adam, Amanda Coston, Ben Laufer, Ezinne Nwankwo, Michael Zanger-Tishler, Eli Ben-Michael, Solon Barocas, Avi Feller, Marissa Gerchick, Talia Gillis, Shion Guha, Daniel Ho, Lily Hu, Kosuke Imai, Sayash Kapoor, Joshua Loftus, Razieh Nabi, Arvind Narayanan, Ben Recht, Juan Carlos Perdomo, Matthew Salganik, Mark Sendak, Alexander Tolbert, Berk Ustun, Suresh Venkatasubramanian, Angelina Wang, Ashia Wilson.  
     Bridging Prediction and Intervention Problems in Social Systems.    
     [[Preprint]](https://arxiv.org/abs/2507.05216).
+
+*   Smriti Jha, Vidhi Jain, Jianyu Xu, Grace Liu, Sowmya Ramesh, Jitender Nagpal, Gretchen Chapman, Benjamin Bellows, Siddhartha Goyal, Aarti Singh, Bryan Wilder.  
+    Developing and evaluating a chatbot to support maternal health care.    
+    **<font color="#1A5276">ML4H-26</font>**. _Machine Learning for Health_. [[arXiv]](https://arxiv.org/abs/2603.13168). 
 
 *   Santiago Cortes-Gomez, Mateo Dulce Rubio, Carlos Patino, Bryan Wilder.  
     The Limits of AI-Driven Allocation: Optimal Screening under Aleatoric Uncertainty.    
