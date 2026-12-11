@@ -12,7 +12,7 @@ author_profile: true
 *   Alex Smolin, Bryan Wilder.  
     Beliefs and Behavior in Language Models.    
     [[Preprint]](https://arxiv.org/abs/2609.07943). [[Code]](https://github.com/bwilder0/llm_beliefs_replication)    
-    _IASEAI'27 (oral)_
+    **<font color="#1A5276">IASEAI-27</font>**. _International Association for Safe & Ethical AI_. **oral** 
 
 *   Khurram Yamin, Christopher Kelly, Bryan Wilder, Eric Horvitz.  
     High-Stakes Decisions with Language Models: Insights from Emergency Triage    
