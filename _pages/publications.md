@@ -14,6 +14,11 @@ author_profile: true
     [[Preprint]](https://arxiv.org/abs/2609.07943). [[Code]](https://github.com/bwilder0/llm_beliefs_replication)    
     **<font color="#1A5276">IASEAI-27</font>**. _International Association for Safe & Ethical AI_. **oral** 
 
+*   Andrew Perrault, Trebor Shankle, and Bryan Wilder.  
+    Is Anyone There to Get Paid? Self-Beliefs and Incentives for AI Systems.    
+    [[Paper]](https://openreview.net/pdf?id=33bgX1daf9)    
+     _EconML: Workshop on Economics for Machine Learning at NeurIPS 2026_. **spotlight** 
+
 *   Khurram Yamin, Christopher Kelly, Bryan Wilder, Eric Horvitz.  
     High-Stakes Decisions with Language Models: Insights from Emergency Triage    
     [[Preprint]](https://arxiv.org/abs/2608.01361).
