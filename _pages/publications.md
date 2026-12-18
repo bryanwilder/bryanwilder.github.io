@@ -47,6 +47,22 @@ author_profile: true
     Bridging Prediction and Intervention Problems in Social Systems.    
     [[Preprint]](https://arxiv.org/abs/2507.05216).
 
+*   Alex Smolin, Bryan Wilder.  
+    Bayesian Intelligence from the Outside.    
+     **<font color="#1A5276">ICLR-27</font>**. _International Conference on Learning Representations_. 2027. [[arXiv]](https://arxiv.org/abs/2609.14724).
+
+*   Yewon Byun, JungHo Lee, Lucas Kania, Edgar Dobriban, Bryan Wilder.  
+    Synthetic-Powered Directional Testing.    
+     **<font color="#1A5276">ICLR-27</font>**. _International Conference on Learning Representations_. 2027. [[arXiv]](https://openreview.net/forum?id=GkKJzkfTgQ).
+
+*   Aishik Nagar, Bryan Wilder.  
+    Monosemantic Retrieval.    
+     **<font color="#1A5276">ICLR-27</font>**. _International Conference on Learning Representations_. 2027. [[arXiv]](https://arxiv.org/abs/2612.27275).
+
+*   Jianyu Xu, Smriti Jha, Aarti Singh, Bryan Wilder.  
+    When Is Coarse Supervision Worth It? Cost-Aware Learning under Unknown Aggregation.    
+     **<font color="#1A5276">ICLR-27</font>**. _International Conference on Learning Representations_. 2027. [[arXiv]](https://arxiv.org/abs/2609.36704).
+
 *   Smriti Jha, Vidhi Jain, Jianyu Xu, Grace Liu, Sowmya Ramesh, Jitender Nagpal, Gretchen Chapman, Benjamin Bellows, Siddhartha Goyal, Aarti Singh, Bryan Wilder.  
     Developing and evaluating a chatbot to support maternal health care.    
     **<font color="#1A5276">ML4H-26</font>**. _Machine Learning for Health_. [[arXiv]](https://arxiv.org/abs/2603.13168). 
